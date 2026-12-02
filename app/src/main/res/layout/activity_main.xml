@@ -64,6 +64,18 @@
             android:layout_height="wrap_content"
             android:text="fortnite10" />
 
+        <TextView
+            android:id="@+id/androidtext11"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="fortnite11" />
+
+        <TextView
+            android:id="@+id/androidtext12"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="fortnite12" />
+
         <ImageView
             android:id="@+id/mascot_gjinka"
             android:layout_width="match_parent"
@@ -72,31 +84,6 @@
             android:scaleType="fitCenter"
             android:contentDescription="Android shit" />
 
-        <!-- speaker testie -->
-        <Button
-            android:id="@+id/btnLeft"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
-            android:text="left sound" />
-
-        <Button
-            android:id="@+id/btnRight"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="rigght sound" />
-
-        <Button
-            android:id="@+id/btnBoth"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="vibro??" />
-
-        <Button
-            android:id="@+id/btnStop"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Stop it now bruh" />
 
     </LinearLayout>
 </ScrollView>
